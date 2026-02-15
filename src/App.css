@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #222;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.header-section {
+  padding: 20px 0;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #444;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #9534D2;
+  flex-shrink: 0;
+}
+
+
+.nav-link-custom {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.nav-link-custom:hover {
+  color: white;
+  background: #333;
+}
+
+.nav-link-custom.active {
+  color: white;
+  background: #3a2a5a;
+  font-weight: bold;
+}
+
+.nav-link-custom img {
+  width: 20px;
+  height: 20px;
+}
+
+
+.btn-purple {
+  background: #9534D2;
+  border-color: #9534D2;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.btn-purple:hover {
+  background: #7a28b3;
+  border-color: #7a28b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(149, 52, 210, 0.4);
+}
+
+
+.afisha h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.film-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.film-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.film-card img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.film-info {
+  padding: 16px;
+}
+
+.film-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.film-genre,
+.film-year {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.film-year {
+  margin-bottom: 12px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #F2EC32;
+}
+
+
+.back-btn {
+  color: #aaa;
+  cursor: pointer;
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.film-header {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.poster img {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.film-details h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.genre-year {
+  color: #aaa;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.description {
+  line-height: 1.6;
+  margin-bottom: 24px;
+  color: #ddd;
+}
+
+.schedule h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.session-group {
+  margin-bottom: 24px;
+}
+
+.session-group h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #aaa;
+}
+
+.sessions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.session-badge {
+  background: #333;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.session-badge:hover {
+  background: #444;
+}
+
